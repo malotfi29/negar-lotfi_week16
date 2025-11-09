@@ -2,9 +2,7 @@ import styles from "./Input.module.css";
 import { IoSearch } from "react-icons/io5";
 import { IoIosCloseCircleOutline } from "react-icons/io";
 
-
-const Input = ({ handleChange, hint, inputValue,setInputValue }) => {
- 
+const Input = ({ handleChange, hint, inputValue, setInputValue }) => {
   return (
     <div className={styles.container}>
       <IoSearch className={styles.btnSearch} />
@@ -17,7 +15,10 @@ const Input = ({ handleChange, hint, inputValue,setInputValue }) => {
           value={inputValue}
         ></input>
       </div>
-      <IoIosCloseCircleOutline className={styles.btnClose} onClick={()=>setInputValue("")} />
+      <IoIosCloseCircleOutline
+        className={styles.btnClose}
+        onClick={() => setInputValue("")}
+      />
     </div>
   );
 };
