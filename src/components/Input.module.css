@@ -1,0 +1,68 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(41, 41, 105);
+    margin: 20px 0;
+    width: 100%;
+    border-radius: 8px;
+    padding: 0 10px;
+}
+
+.input {
+  position: relative;
+  color: #fff;
+  overflow: hidden;
+}
+
+.input input {
+  padding: 10px;
+  background-color: rgb(41, 41, 105);
+  width: 100%;
+  font-size: 20px;
+  z-index: 2;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif3;
+  border: none;
+  outline: none;
+  color: #fff;
+}
+
+.input label {
+  position: absolute;
+  left: 9px;
+  top: 0;
+  bottom: 0;
+  font-size: 20px;
+  opacity: 0.3;
+  z-index: 1;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.btnSearch,
+.btnClose{
+    color: #fff;
+    width: 25px;
+    height: 25px;
+  }
+  
+  .btnClose{
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: red;
+
+}
+.btnClose:hover{
+  transform: scale(1.1);
+}
+
+@media screen and (min-width:368px) {
+  .container{
+    width: 350px;
+  }
+  
+}
